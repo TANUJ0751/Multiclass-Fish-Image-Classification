@@ -37,6 +37,7 @@ CLASS_NAMES = sorted(os.listdir("./data/train"))
 # === STREAMLIT PAGE CONFIG ===
 st.set_page_config(page_title="Fish Image Classifier", layout="centered")
 st.title("🐟 Multiclass Fish Image Classification")
+st.caption("Created by Tanuj Jain | [Website](https://tanujs.in) | [GitHub](https://github.com/TANUJ0751) | [LinkedIn](https://www.linkedin.com/in/tanujjainprofile)")
 st.markdown("Upload a fish image and select a model to predict the species.")
 
 # === MODEL SELECTION ===
