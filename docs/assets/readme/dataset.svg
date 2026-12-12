@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 195" width="1000" height="195" role="img" aria-labelledby="title description" font-family="Arial, sans-serif" fill="#F1FAEE">
+<title id="title">Dataset split</title>
+<desc id="description">6,225 training, 1,092 validation and 3,187 test images.</desc>
+<rect width="1000" height="195" rx="22" fill="#073B43"/>
+<text x="36" y="49" font-size="33" font-family="Georgia, serif" fill="#F1FAEE">Image collection</text>
+<text x="720" y="48" font-size="23" font-family="Arial, sans-serif" fill="#63E6BE">10,504 JPEG images</text>
+<rect x="36" y="78" width="545.22" height="30" rx="4" fill="#63E6BE"/>
+<circle cx="46" cy="152" r="7" fill="#63E6BE"/>
+<text x="66" y="160" font-size="23" font-family="Arial, sans-serif" fill="#F1FAEE">Training   6,225</text>
+<rect x="585.22" y="78" width="95.64" height="30" rx="4" fill="#FB7185"/>
+<circle cx="366" cy="152" r="7" fill="#FB7185"/>
+<text x="386" y="160" font-size="23" font-family="Arial, sans-serif" fill="#F1FAEE">Validation   1,092</text>
+<rect x="684.86" y="78" width="279.14" height="30" rx="4" fill="#F1FAEE"/>
+<circle cx="686" cy="152" r="7" fill="#F1FAEE"/>
+<text x="706" y="160" font-size="23" font-family="Arial, sans-serif" fill="#F1FAEE">Test   3,187</text>
+
+</svg>

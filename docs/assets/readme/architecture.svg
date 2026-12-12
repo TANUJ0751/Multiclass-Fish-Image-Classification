@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 316" width="1000" height="316" role="img" aria-labelledby="title description" font-family="Arial, sans-serif" fill="#F1FAEE">
+<title id="title">Training and prediction</title>
+<desc id="description">The notebook fits models and saves HDF5 files. Streamlit loads a selected model and ranks its output after resizing and preprocessing an upload.</desc>
+<rect width="1000" height="316" rx="22" fill="#073B43"/>
+<text x="32" y="48" font-size="18" font-family="Arial, sans-serif" fill="#63E6BE">01   /   NOTEBOOK</text>
+<rect x="30" y="70" width="206" height="66" rx="11" fill="#10515A"/>
+<text x="47" y="111" font-size="21" font-family="Arial, sans-serif" fill="#F1FAEE">Training folders</text>
+<text x="239" y="112" font-size="26" font-family="Arial, sans-serif" fill="#63E6BE">→</text>
+<rect x="274" y="70" width="206" height="66" rx="11" fill="#10515A"/>
+<text x="291" y="111" font-size="21" font-family="Arial, sans-serif" fill="#F1FAEE">Augment &amp; scale</text>
+<text x="483" y="112" font-size="26" font-family="Arial, sans-serif" fill="#63E6BE">→</text>
+<rect x="518" y="70" width="206" height="66" rx="11" fill="#10515A"/>
+<text x="535" y="111" font-size="21" font-family="Arial, sans-serif" fill="#F1FAEE">Fit model</text>
+<text x="727" y="112" font-size="26" font-family="Arial, sans-serif" fill="#63E6BE">→</text>
+<rect x="762" y="70" width="206" height="66" rx="11" fill="#10515A"/>
+<text x="779" y="111" font-size="21" font-family="Arial, sans-serif" fill="#F1FAEE">Save .h5</text>
+<text x="32" y="196" font-size="18" font-family="Arial, sans-serif" fill="#63E6BE">02   /   STREAMLIT</text>
+<rect x="30" y="218" width="206" height="66" rx="11" fill="#10515A"/>
+<text x="47" y="259" font-size="21" font-family="Arial, sans-serif" fill="#F1FAEE">Upload image</text>
+<text x="239" y="260" font-size="26" font-family="Arial, sans-serif" fill="#63E6BE">→</text>
+<rect x="274" y="218" width="206" height="66" rx="11" fill="#10515A"/>
+<text x="291" y="259" font-size="21" font-family="Arial, sans-serif" fill="#F1FAEE">RGB · 224 × 224</text>
+<text x="483" y="260" font-size="26" font-family="Arial, sans-serif" fill="#63E6BE">→</text>
+<rect x="518" y="218" width="206" height="66" rx="11" fill="#10515A"/>
+<text x="535" y="259" font-size="21" font-family="Arial, sans-serif" fill="#F1FAEE">Preprocess</text>
+<text x="727" y="260" font-size="26" font-family="Arial, sans-serif" fill="#63E6BE">→</text>
+<rect x="762" y="218" width="206" height="66" rx="11" fill="#10515A"/>
+<text x="779" y="259" font-size="21" font-family="Arial, sans-serif" fill="#F1FAEE">Predict &amp; rank</text>
+<path d="M865 136V171H555M565 164L555 171L565 178" fill="none" stroke="#FB7185" stroke-dasharray="5 5" stroke-width="2"/><text x="312" y="178" font-size="21" font-family="Arial, sans-serif" fill="#F1FAEE">Load selected weights</text>
+
+<circle r="4" fill="#63E6BE" opacity="0">
+  <animateMotion path="M40 279H958" dur="4s" repeatCount="1"/>
+  <animate attributeName="opacity" values="0;1;1;0" dur="4s" repeatCount="1"/>
+</circle>
+</svg>
